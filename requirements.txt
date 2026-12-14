@@ -1,0 +1,8 @@
+langchain
+langchain-google-genai
+langchain-groq
+pydantic
+streamlit
+python-dotenv
+matplotlib
+pandas

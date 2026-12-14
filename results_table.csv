@@ -1,0 +1,5 @@
+Version,Accuracy (%),Hallucination Rate (%),Format Compliance (%),Average Latency (s)
+P1,72.78,30.0,0.0,9.11
+P2,67.44,43.33,100.0,6.52
+P3,73.56,36.67,100.0,17.77
+P4,78.56,6.67,100.0,25.57

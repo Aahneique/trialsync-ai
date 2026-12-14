@@ -1,0 +1,588 @@
+[
+  {
+    "id": "normal_01",
+    "category": "normal",
+    "clinical_text": "Inclusion Criteria: Male or female patients aged >= 18 years with histologically confirmed Stage IIIB or IV non-small cell lung cancer.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "age",
+          "operator": ">=",
+          "value": "18",
+          "unit": "years",
+          "negation_flag": false
+        },
+        {
+          "parameter": "histologically confirmed Stage IIIB or IV non-small cell lung cancer",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_02",
+    "category": "normal",
+    "clinical_text": "Participants must have an Eastern Cooperative Oncology Group (ECOG) performance status <= 1.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "ECOG performance status",
+          "operator": "<=",
+          "value": "1",
+          "unit": null,
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_03",
+    "category": "normal",
+    "clinical_text": "Adequate bone marrow function as demonstrated by absolute neutrophil count (ANC) >= 1500 /uL and platelet count >= 100000 /uL.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "absolute neutrophil count (ANC)",
+          "operator": ">=",
+          "value": "1500",
+          "unit": "/uL",
+          "negation_flag": false
+        },
+        {
+          "parameter": "platelet count",
+          "operator": ">=",
+          "value": "100000",
+          "unit": "/uL",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_04",
+    "category": "normal",
+    "clinical_text": "Eligible patients must have hemoglobin >= 9.0 g/dL without transfusion support.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "hemoglobin",
+          "operator": ">=",
+          "value": "9.0",
+          "unit": "g/dL",
+          "negation_flag": false
+        },
+        {
+          "parameter": "transfusion support",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_05",
+    "category": "normal",
+    "clinical_text": "Adequate renal function defined as serum creatinine <= 1.5 mg/dL.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "serum creatinine",
+          "operator": "<=",
+          "value": "1.5",
+          "unit": "mg/dL",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_06",
+    "category": "normal",
+    "clinical_text": "Adults with Type 2 diabetes mellitus and glycated hemoglobin (HbA1c) >= 7.0% at screening.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "Type 2 diabetes mellitus",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": false
+        },
+        {
+          "parameter": "HbA1c",
+          "operator": ">=",
+          "value": "7.0",
+          "unit": "%",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_07",
+    "category": "normal",
+    "clinical_text": "Left ventricular ejection fraction (LVEF) >= 50% measured by echocardiogram or MUGA scan.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "left ventricular ejection fraction (LVEF)",
+          "operator": ">=",
+          "value": "50",
+          "unit": "%",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_08",
+    "category": "normal",
+    "clinical_text": "Patients with hepatic function showing total bilirubin <= 1.5 mg/dL and AST <= 120 U/L.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "total bilirubin",
+          "operator": "<=",
+          "value": "1.5",
+          "unit": "mg/dL",
+          "negation_flag": false
+        },
+        {
+          "parameter": "AST",
+          "operator": "<=",
+          "value": "120",
+          "unit": "U/L",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_09",
+    "category": "normal",
+    "clinical_text": "Confirmed diagnosis of HER2-positive breast cancer with body mass index (BMI) >= 18.5 kg/m2.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "HER2-positive breast cancer",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": false
+        },
+        {
+          "parameter": "body mass index (BMI)",
+          "operator": ">=",
+          "value": "18.5",
+          "unit": "kg/m2",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_10",
+    "category": "normal",
+    "clinical_text": "Estimated glomerular filtration rate (eGFR) >= 60 mL/min/1.73m2 and serum potassium <= 5.0 mmol/L.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "estimated glomerular filtration rate (eGFR)",
+          "operator": ">=",
+          "value": "60",
+          "unit": "mL/min/1.73m2",
+          "negation_flag": false
+        },
+        {
+          "parameter": "serum potassium",
+          "operator": "<=",
+          "value": "5.0",
+          "unit": "mmol/L",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_11",
+    "category": "normal",
+    "clinical_text": "Patients aged >= 65 years diagnosed with chronic lymphocytic leukemia and systolic blood pressure <= 140 mmHg.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "age",
+          "operator": ">=",
+          "value": "65",
+          "unit": "years",
+          "negation_flag": false
+        },
+        {
+          "parameter": "chronic lymphocytic leukemia",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": false
+        },
+        {
+          "parameter": "systolic blood pressure",
+          "operator": "<=",
+          "value": "140",
+          "unit": "mmHg",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "normal_12",
+    "category": "normal",
+    "clinical_text": "Serum albumin >= 3.0 g/dL and international normalized ratio (INR) <= 1.5 prior to baseline biopsy.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "serum albumin",
+          "operator": ">=",
+          "value": "3.0",
+          "unit": "g/dL",
+          "negation_flag": false
+        },
+        {
+          "parameter": "international normalized ratio (INR)",
+          "operator": "<=",
+          "value": "1.5",
+          "unit": null,
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_01",
+    "category": "difficult",
+    "clinical_text": "Patients must have had no prior PD-1 inhibitors or PD-L1 inhibitors in any treatment setting.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "prior PD-1 inhibitors",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        },
+        {
+          "parameter": "prior PD-L1 inhibitors",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_02",
+    "category": "difficult",
+    "clinical_text": "Exclusion Criteria: Systemic chemotherapy or investigational drug therapy within 60 days prior to Day 1 dosing.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "systemic chemotherapy",
+          "operator": "<=",
+          "value": "60",
+          "unit": "days",
+          "negation_flag": true
+        },
+        {
+          "parameter": "investigational drug therapy",
+          "operator": "<=",
+          "value": "60",
+          "unit": "days",
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_03",
+    "category": "difficult",
+    "clinical_text": "Participants must not have received major surgery within 28 days before randomization and must have no active CNS metastases.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "major surgery",
+          "operator": "<=",
+          "value": "28",
+          "unit": "days",
+          "negation_flag": true
+        },
+        {
+          "parameter": "active CNS metastases",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_04",
+    "category": "difficult",
+    "clinical_text": "Total bilirubin must be strictly < 1.5 x ULN and Fridericia-corrected QT interval (QTcF) < 470 ms.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "total bilirubin",
+          "operator": "<",
+          "value": "1.5",
+          "unit": "x ULN",
+          "negation_flag": false
+        },
+        {
+          "parameter": "QTcF",
+          "operator": "<",
+          "value": "470",
+          "unit": "ms",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_05",
+    "category": "difficult",
+    "clinical_text": "Eligible patients are aged 18 to 75 years with HbA1c between 6.5% and 10.0% inclusive.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "age",
+          "operator": "range",
+          "value": "18-75",
+          "unit": "years",
+          "negation_flag": false
+        },
+        {
+          "parameter": "HbA1c",
+          "operator": "range",
+          "value": "6.5-10.0",
+          "unit": "%",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_06",
+    "category": "difficult",
+    "clinical_text": "Patients who received a live attenuated vaccine within 30 days prior to the first dose are excluded.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "live attenuated vaccine",
+          "operator": "<=",
+          "value": "30",
+          "unit": "days",
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_07",
+    "category": "difficult",
+    "clinical_text": "Prior palliative radiotherapy is permitted provided it was completed >= 14 days prior to study entry, with no prior thoracic radiation.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "prior palliative radiotherapy washout",
+          "operator": ">=",
+          "value": "14",
+          "unit": "days",
+          "negation_flag": false
+        },
+        {
+          "parameter": "prior thoracic radiation",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_08",
+    "category": "difficult",
+    "clinical_text": "Participants must be free of active hepatitis B or hepatitis C infection and have ALT <= 2.5 x ULN.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "active hepatitis B infection",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        },
+        {
+          "parameter": "active hepatitis C infection",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        },
+        {
+          "parameter": "ALT",
+          "operator": "<=",
+          "value": "2.5",
+          "unit": "x ULN",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_09",
+    "category": "difficult",
+    "clinical_text": "White blood cell count > 3.0 x 10^9/L and platelet count >= 100 x 10^9/L at screening.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "white blood cell count",
+          "operator": ">",
+          "value": "3.0",
+          "unit": "x 10^9/L",
+          "negation_flag": false
+        },
+        {
+          "parameter": "platelet count",
+          "operator": ">=",
+          "value": "100",
+          "unit": "x 10^9/L",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_10",
+    "category": "difficult",
+    "clinical_text": "Exclusion: Known history of autoimmune disease requiring systemic immunosuppression within the past 2 years.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "autoimmune disease requiring systemic immunosuppression",
+          "operator": "<=",
+          "value": "2",
+          "unit": "years",
+          "negation_flag": true
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_11",
+    "category": "difficult",
+    "clinical_text": "Patients must not have uncontrolled hypertension, defined as resting diastolic blood pressure > 95 mmHg, and must have eGFR >= 45 mL/min/1.73m2.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "resting diastolic blood pressure",
+          "operator": ">",
+          "value": "95",
+          "unit": "mmHg",
+          "negation_flag": true
+        },
+        {
+          "parameter": "eGFR",
+          "operator": ">=",
+          "value": "45",
+          "unit": "mL/min/1.73m2",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "difficult_12",
+    "category": "difficult",
+    "clinical_text": "Pregnant or breastfeeding individuals are excluded; female patients of childbearing potential must have a negative serum pregnancy test within 7 days before first dose.",
+    "ground_truth": {
+      "criteria": [
+        {
+          "parameter": "pregnant",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        },
+        {
+          "parameter": "breastfeeding",
+          "operator": "==",
+          "value": "present",
+          "unit": null,
+          "negation_flag": true
+        },
+        {
+          "parameter": "negative serum pregnancy test",
+          "operator": "<=",
+          "value": "7",
+          "unit": "days",
+          "negation_flag": false
+        }
+      ]
+    }
+  },
+  {
+    "id": "edge_01",
+    "category": "edge_out_of_scope",
+    "clinical_text": "Serum creatinine must be",
+    "ground_truth": {
+      "criteria": []
+    }
+  },
+  {
+    "id": "edge_02",
+    "category": "edge_out_of_scope",
+    "clinical_text": "Parking passes are validated at the hospital main lobby desk Monday through Friday from 8:00 AM to 5:00 PM.",
+    "ground_truth": {
+      "criteria": []
+    }
+  },
+  {
+    "id": "edge_03",
+    "category": "edge_out_of_scope",
+    "clinical_text": "Please submit IRB amendment form 104-B to the clinical trials office before next Tuesday.",
+    "ground_truth": {
+      "criteria": []
+    }
+  },
+  {
+    "id": "edge_04",
+    "category": "edge_out_of_scope",
+    "clinical_text": "Patients with prior",
+    "ground_truth": {
+      "criteria": []
+    }
+  },
+  {
+    "id": "edge_05",
+    "category": "edge_out_of_scope",
+    "clinical_text": "All laboratory parameters and vital signs should be generally acceptable in the opinion of the study investigator.",
+    "ground_truth": {
+      "criteria": []
+    }
+  },
+  {
+    "id": "edge_06",
+    "category": "edge_out_of_scope",
+    "clinical_text": "Clinical trial sponsor contact details and emergency 24-hour pager numbers are listed in Appendix C.",
+    "ground_truth": {
+      "criteria": []
+    }
+  }
+]
